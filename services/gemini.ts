@@ -1,6 +1,6 @@
 
 import { GoogleGenAI, Type, GenerateContentResponse } from "@google/genai";
-import { TripPlan, PlaceDetails, TripRequest } from "../types";
+import { TripPlan, PlaceDetails, TripRequest } from "../components/types";
 
 const getAiClient = () => new GoogleGenAI({ apiKey: process.env.API_KEY });
 
@@ -127,7 +127,7 @@ export const getPlaceDetails = async (query: string): Promise<{ details: PlaceDe
   const ai = getAiClient();
   try {
     const response = await ai.models.generateContent({
-      model: 'gemini-2.5-flash',
+      model: 'gemini-3-pro-preview',
       contents: `Details for: "${query}". Provide a summary, address, and rating if available.`,
       config: {
         tools: [{ googleMaps: {} }],

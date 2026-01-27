@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { MapPin, Star, Loader2, Sparkles, Tag } from 'lucide-react';
 import { getPlaceDetails } from '../services/gemini';
-import { PlaceDetails } from '../types';
+import { PlaceDetails } from './types';
 import { GroundingSources } from './GroundingSources';
 
 interface Props {
