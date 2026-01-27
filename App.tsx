@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react';
 import { generateTripItinerary } from './services/gemini';
-import { TripPlan, TripRequest } from './types';
+import { TripPlan, TripRequest } from './components/types';
 import { ItineraryDisplay } from './components/ItineraryDisplay';
 import { MapPin, Calendar, ArrowRight, Flag, Compass, Bike, ChevronLeft, Loader2, Sparkles, Map, Mountain } from 'lucide-react';
 
